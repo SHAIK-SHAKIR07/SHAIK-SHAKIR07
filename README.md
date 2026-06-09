@@ -71,7 +71,7 @@
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### 🛒 MARKET-NEST
 
@@ -79,6 +79,13 @@ A full-stack marketplace application built using the MERN stack where users can 
 
 🔗 Project Repository:
 👉 [MARKET-NEST](https://github.com/SHAIK-SHAKIR07/MARKET-NEST)
+
+### 🎓 Alumini-Connect
+
+A platform connecting alumni for networking, mentorship, and career opportunities.
+
+🔗 Project Repository:
+👉 [Alumini-Connect](https://github.com/SHAIK-SHAKIR07/Alumini-Connect)
 
 ---
 
