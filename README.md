@@ -25,15 +25,15 @@
 
 🔥 Solved:
 
-* 🟡 **270+ Problems** on LeetCode
+* 🟡 **300+ Problems** on LeetCode
 * 🟤 **170+ Problems** on CodeChef
 * 🟢 **150+ Problems** on GeeksforGeeks
 
 🏆 Achievements:
 
 * 💯 100 Days Consistency Badge on LeetCode
-* 🛠️ Built 5+ Mini Projects
-* 💼 Developing Full Stack Projects during Internship
+* 🛠️ Built 5+ Projects
+* 💼 Developed Full Stack Projects during Internship
 
 ---
 
@@ -41,9 +41,9 @@
 
 ### 🌐 Web Development Intern — 3 Skills
 
-✨ Working on real-world web applications
-⚡ Improving frontend & backend development skills
-🚀 Building scalable MERN stack projects
+✨ Worked on real-world web applications
+⚡ Improved frontend & backend development skills
+🚀 Build scalable MERN stack projects
 
 ---
 
